@@ -31,7 +31,7 @@ THEMES = {
 }
 
 PROJECTS = [
-    ("mmsimpulse", "The illogical-impulse shell on KDE, without plasmashell.", "Python"),
+    ("mmsimpulse", "A bare KWin Wayland session for any shell, with Hyprland-style workspaces, config and IPC.", "Python"),
     ("passkey", "Your Android fingerprint as a FIDO2 security key on Linux: login, sudo, polkit and browsers.", "Rust"),
     ("mahirsn-patches", "Morphe add-on patches for YouTube: watch history kept on your own server.", "Java"),
     ("Craftography", "A camera mod for Minecraft: lens, exposure and framing controls, with photos up to 8K.", "Java"),
